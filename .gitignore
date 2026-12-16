@@ -1,6 +1,27 @@
+# Secrets and local configuration
 .env
+.env.*
+!.env.example
+.mcp.json
+
+# Dependencies and build output
 node_modules/
 venv/
+.venv/
+dist/
+.vite/
+
+# Python caches
 __pycache__/
+*.pyc
+.pytest_cache/
+
+# Local service state
+*.pid
+*.log
+.temp/
+
+# Editor and OS files
 .DS_Store
-.env
+.idea/
+.vscode/
